@@ -18,8 +18,8 @@
     <meta property="og:image" content="assets/yining-wu-profile.png" />
     <title>Yining Wu | AI for Health Researcher</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=20261020-2" />
-    <script src="script.js?v=20260828" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261213" />
+    <script src="script.js?v=20261213" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -97,12 +97,16 @@
             evidence-grounded AI systems for healthcare.
           </p>
           <p class="phd-note">I am currently seeking Ph.D. opportunities.</p>
+          <div class="intro-actions" aria-label="Explore the website">
+            <a href="#research">Explore Research <span aria-hidden="true">↓</span></a>
+            <a href="#publications">Browse Papers <span aria-hidden="true">↓</span></a>
+            <a href="assets/Yining_Wu_CV.pdf?v=20261207" target="_blank" rel="noreferrer">View CV <span aria-hidden="true">↗</span></a>
+          </div>
           <div class="profile-links" aria-label="Contact and profile links">
             <a href="mailto:yining.wu@utexas.edu">Email</a>
             <a href="https://scholar.google.com/citations?user=ZqIxdioAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
             <a href="https://github.com/nina510" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/yining-wu-3b27a5383/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="assets/Yining_Wu_CV.pdf?v=20261207" target="_blank">CV</a>
           </div>
         </div>
 
@@ -158,17 +162,17 @@
         </div>
       </section>
 
-      <section class="page-section section-shell" id="research">
+      <section class="page-section section-shell research-book" id="research" aria-labelledby="research-heading">
         <div class="section-label">
           <span>02</span>
-          <h2>Selected research</h2>
+          <h2 id="research-heading">Selected research</h2>
         </div>
         <p class="section-intro">
           Current work on clinical agents that learn from feedback, controllable virtual patients,
           and rigorous evaluation of how LLMs use clinical evidence.
         </p>
 
-        <div class="project-list">
+        <div class="project-list" id="research-pages">
           <article class="project-item">
             <a
               class="project-image"
@@ -381,6 +385,12 @@
               </div>
             </div>
           </article>
+        </div>
+        <div class="book-controls" hidden>
+          <button type="button" data-turn="-1" aria-controls="research-pages">← Previous</button>
+          <span class="book-page-number" aria-hidden="true"></span>
+          <span class="sr-only" role="status"></span>
+          <button type="button" data-turn="1" aria-controls="research-pages">Next →</button>
         </div>
       </section>
 
